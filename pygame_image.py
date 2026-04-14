@@ -18,9 +18,10 @@ def main():
         for event in pg.event.get():
             if event.type == pg.QUIT: return
 
-        x = tmr % 1600
+        x = tmr % 3200
         screen.blit(bg_img, [-x, 0])
         screen.blit(bg_img2, [-x + 1600, 0]) # 反転したものを配置
+        screen.blit(bg_img, [-x + 3200, 0])
         screen.blit(kk_img, [300, 200])
         pg.display.update()
         tmr += 1        
