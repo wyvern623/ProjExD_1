@@ -25,7 +25,7 @@ def main():
         screen.blit(bg_img2, [-x + 1600, 0]) # 反転したものを配置
         screen.blit(bg_img, [-x + 3200, 0])
         key_lst = pg.key.get_pressed()
-        
+
         # 背景と同じ速度で左に流す
         move_x = -1
         move_y = 0
